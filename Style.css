@@ -1,0 +1,93 @@
+body {
+    background-color: #F7F9FC; 
+    color: #4A4A4A;
+    font-family: 'Open Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    font-size: 17px;
+    margin: 0;
+    line-height: 1.6;
+}
+
+h1, h2 {
+    font-family: 'Roboto', sans-serif;
+    color: #2D3E50;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 32px;
+    font-weight: 900;
+}
+
+h2 {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.container {
+    width: 600px;
+    margin: 40px auto;
+}
+
+.card {
+    background: white;
+    padding: 40px;
+    margin-bottom: 25px;
+    border-radius: 8px; 
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08); 
+    text-align: center;
+}
+
+.img-circle {
+    width: 80px;  
+    height: 80px; 
+    border-radius: 50%; 
+    object-fit: cover;
+    margin: 15px 0;
+    border: 3px solid #F7F9FC; 
+}
+
+.btn-purple {
+    background-color: #6766E3;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 4px;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 10px;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+.btn-purple:hover {
+    background-color: #5251c5;
+}
+
+.list-inline {
+    list-style: none; 
+    padding: 0;
+    display: flex; 
+    justify-content: center; 
+    margin-top: 25px;
+}
+
+.list-inline li {
+    margin: 0 20px; 
+}
+
+.icon-link {
+    font-size: 40px; 
+    color: #6766E3;  
+    text-decoration: none; 
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.icon-link:hover {
+    color: #2D3E50; 
+    transform: scale(1.15); 
+}
+
+@media (max-width: 760px) {
+    .container {
+        width: 90%;
+    }
+}
